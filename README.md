@@ -11,6 +11,14 @@
 
 Use this file like `SECURITY.md` or `AGENTS.md`: as an operational policy for humans and AI agents.
 
+It is one of three companion standards:
+
+| Standard | Purpose |
+| :--- | :--- |
+| [ACCESSIBILITY.md](https://github.com/mgifford/ACCESSIBILITY.md) | Inclusion requirements and contributor guardrails |
+| [SUSTAINABILITY.md](https://github.com/mgifford/sustainability.md) | Environmental and compute-efficiency constraints |
+| [STYLES.md](https://github.com/mgifford/STYLES.md) | Voice, design tokens, and AI agent style rules |
+
 ---
 
 ## Why this exists
@@ -232,6 +240,7 @@ This section documents actual AI usage in this project, distinct from the [AI us
 | Add Lighthouse score badges to README via new badge generation workflow | GitHub Copilot Coding Agent (Claude Sonnet 4.5) | 2026-04-04 |
 | Remove README frontmatter (visible on GitHub.com); add Jekyll defaults in _config.yml; add monthly schedule to lighthouse-badges workflow | GitHub Copilot Coding Agent (Claude Sonnet 4.5) | 2026-04-04 |
 | Upgrade Node.js from 20 to 24 (latest stable LTS) in CI workflows and add .nvmrc | GitHub Copilot Coding Agent (Claude Sonnet 4.5) | 2026-04-04 |
+| Fix broken site links and CI failures, link the companion standards, and add the shared site check | Claude Code (Claude / Anthropic) | 2026-12-29 |
 | Sync Firefox Profiler instructions from html2html repository | Antigravity Coding Agent (Gemini 3.1 Pro) | 2026-04-04 |
 
 ---
@@ -254,7 +263,7 @@ This section documents actual AI usage in this project, distinct from the [AI us
 - GitHub Pages build fetches the latest `guidelines.json` from the WSG source at build time.
 - The repository intentionally does not track a committed local copy of `guidelines.json`.
 - CI checks run on pushes and pull requests for Markdown linting, YAML linting/validation, workflow linting, local link checking, and Jekyll build verification.
-- Lighthouse CI runs on every non-draft pull request against `https://mgifford.github.io/sustainability.md/` with category score gates (starter thresholds), and should be tightened over time toward 100 in all categories.
+- Lighthouse CI runs on every non-draft pull request against `https://mgifford.github.io/SUSTAINABILITY.md/` with category score gates (starter thresholds), and should be tightened over time toward 100 in all categories.
 - A monthly sustainability snapshot workflow (`.github/workflows/monthly-sustainability.yml`) runs a full Lighthouse audit on the first of each month and measures runner energy via Eco-CI, tracking long-term carbon trends.
 - A Lighthouse badge workflow (`.github/workflows/lighthouse-badges.yml`) runs on pushes to `main` that affect content files, audits the home page, and commits updated SVG score badges to `badges/` for display in this README.
 

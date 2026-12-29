@@ -21,7 +21,7 @@ lede: Covers four complementary approaches — JSON-LD, RDFa, Microdata, and sit
 This document provides practical guidance for implementing machine-readable metadata.
 It applies to human developers and to AI coding agents generating or reviewing HTML.
 
-See [examples/MACHINE_READABLE_METADATA_DEMO.html](MACHINE_READABLE_METADATA_DEMO.html)
+See [examples/MACHINE_READABLE_METADATA_DEMO.html]({{ "/examples/MACHINE_READABLE_METADATA_DEMO.html" | relative_url }})
 for a working reference page that puts these patterns into practice.
 
 ---
@@ -83,7 +83,7 @@ Google, Bing, and the major AI crawlers.
   "author": {
     "@type": "Organization",
     "name": "SUSTAINABILITY.md Project",
-    "url": "https://mgifford.github.io/sustainability.md/"
+    "url": "https://mgifford.github.io/SUSTAINABILITY.md/"
   }
 }
 </script>

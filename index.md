@@ -12,7 +12,7 @@ secondary_cta_label: View on GitHub
 secondary_cta_url: https://github.com/mgifford/sustainability.md
 code_card_title: Simple Sample SUSTAINABILITY.md
 code_card_link_label: See full policy example
-code_card_link_url: ./README.md
+code_card_link_url: ./README.html
 code_snippet: |
   # SUSTAINABILITY.md
 
@@ -50,7 +50,7 @@ reference_cards:
     url: ./action-playbook/
   - title: Policy File
     label: README.md
-    url: ./README/
+    url: ./README.html
   - title: GitHub Actions Guide
     label: API capabilities for carbon-aware computing
     url: ./github-actions-sustainability/
@@ -77,7 +77,7 @@ reference_cards:
     url: ./sustainablewebdesign/
   - title: Machine-Readable Metadata
     label: JSON-LD, RDFa, Microdata and sitemap guidance
-    url: ./examples/MACHINE_READABLE_METADATA.md
+    url: ./examples/MACHINE_READABLE_METADATA/
 adopt_heading: How to Adopt
 adopt_steps:
   - title: 1. Publish a starter commitment
@@ -109,6 +109,13 @@ digital waste, handles trade-offs, and enforces sustainability in daily work.
 - **Operational ownership:** named owners, targets, and review cadence.
 - **CI enforcement:** checks that prevent regression, not just aspirational text.
 - **Continuous improvement:** a ratchet model that gets stricter over time.
+
+## Part of a set of three
+
+SUSTAINABILITY.md works on its own, and alongside two companion standards:
+
+- [ACCESSIBILITY.md](https://mgifford.github.io/ACCESSIBILITY.md/): inclusion requirements and contributor guardrails.
+- [STYLES.md](https://mgifford.github.io/STYLES.md/): voice, design tokens, and style rules for people and AI agents.
 
 ## Start in under 30 minutes
 

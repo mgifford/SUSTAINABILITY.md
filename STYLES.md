@@ -299,7 +299,7 @@ Also see: `AGENTS.md`, `CONTENT-STYLE-GUIDE.md`, `ACCESSIBILITY.md`.
 - [W3C Web Sustainability Guidelines (WSG)](https://www.w3.org/TR/web-sustainability-guidelines/)
 - [California Design System](https://designsystem.webstandards.ca.gov/)
 - [Harvard Accessibility and Readability](https://accessibility.huit.harvard.edu/design-readability)
-- [ACCESSIBILITY.md STYLE.md](https://github.com/mgifford/ACCESSIBILITY.md/blob/main/STYLE.md)
+- [ACCESSIBILITY.md style guide](https://github.com/mgifford/ACCESSIBILITY.md/blob/main/docs/STYLES.md)
 
 ---
 

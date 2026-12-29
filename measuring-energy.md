@@ -336,7 +336,7 @@ Review your analytics for:
 - [Kepler – Kubernetes energy monitoring (CNCF)](https://github.com/sustainable-computing-io/kepler)
 - [Green Web Foundation – hosting check](https://www.thegreenwebfoundation.org/)
 - [Chrome User Experience Report (CrUX)](https://developer.chrome.com/docs/crux/)
-- [GitHub Actions sustainability guide](./github-actions-sustainability/)
+- [GitHub Actions sustainability guide](./github-actions-sustainability.md)
 
 ---
 

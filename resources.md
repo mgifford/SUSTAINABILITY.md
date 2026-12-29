@@ -27,7 +27,7 @@ This page provides a focused Jekyll Markdown entry point for WSG resources.
 
 ## Measuring energy
 
-- [Measuring Web Energy Use](./measuring-energy/) – tools and techniques for measuring energy across server, transmission, storage, execution, and engagement layers
+- [Measuring Web Energy Use](./measuring-energy.md) – tools and techniques for measuring energy across server, transmission, storage, execution, and engagement layers
 
 ## Disclosure and transparency tools
 
