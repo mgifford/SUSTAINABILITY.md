@@ -5,11 +5,21 @@ baseurl: /SUSTAINABILITY.md
 markdown: kramdown
 permalink: pretty
 
+# GitHub Pages skips these two files unless they are listed here.
+include:
+  - README.md
+  - CONTRIBUTING.md
+
+# The page layout already prints the title, so drop the matching first heading.
+titles_from_headings:
+  strip_title: true
+
 defaults:
   - scope:
       path: "README.md"
     values:
       layout: page
+      permalink: /README.html
       title: Policy File
       meta_title: "Policy File · SUSTAINABILITY.md"
       description: "Project instructions for reducing digital emissions, resource use, and waste across product, code, and operations."

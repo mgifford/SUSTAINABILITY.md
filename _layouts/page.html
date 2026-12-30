@@ -54,7 +54,8 @@
 
         <section>
           <div class="wrap prose">
-            {{ content }}
+            {% comment %} Markdown task lists render as disabled checkboxes with no accessible name. Show plain list items instead. {% endcomment %}
+            {{ content | replace: '<input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />', '' }}
           </div>
         </section>
       </main>

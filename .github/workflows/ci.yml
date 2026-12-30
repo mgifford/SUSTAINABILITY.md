@@ -125,3 +125,26 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
+      # Blocks on new WCAG 2.2 A/AA axe failures, script errors and broken
+      # internal links, compared with the live site.
+      - name: Check the built site
+        uses: mgifford/tune-my-repos/.github/actions/site-check@493c074b1216f657f92da3d1567ecab147f392b2
+        with:
+          site-dir: ./_site
+          max-pages: 14
+          pages: |
+            /
+            /README.html
+            /ACCESSIBILITY/
+            /SUSTAINABILITY/
+            /CONTRIBUTING/
+            /action-playbook/
+            /resources/
+            /measuring-energy/
+            /reporting-sustainability-metrics/
+            /examples/CI_CD_SUSTAINABILITY_BEST_PRACTICES/
+            /examples/SEMANTIC_HTML_LINTING/
+            /examples/SEMANTIC_HTML_DEMO.html
+            /examples/CO2JS_FOOTER_DEMO.html
+            /examples/MACHINE_READABLE_METADATA_DEMO.html

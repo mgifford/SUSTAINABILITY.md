@@ -22,7 +22,7 @@ lede: Covers three complementary tools — html-validate, HTMLHint, and the W3C 
 This document provides practical guidance for enforcing semantic HTML automatically. It
 applies to human developers and to AI coding agents generating or reviewing markup.
 
-See [examples/SEMANTIC_HTML_DEMO.html](SEMANTIC_HTML_DEMO.html) for a working reference
+See [examples/SEMANTIC_HTML_DEMO.html]({{ "/examples/SEMANTIC_HTML_DEMO.html" | relative_url }}) for a working reference
 page that puts these patterns into practice.
 
 ---

@@ -142,7 +142,7 @@ window.addEventListener("load", () => {
 baseline is lower-impact and equally informative. Reserve dynamic calculation for cases where
 the number is meaningfully different between page loads.
 
-See [CO2JS\_FOOTER\_DEMO.html](examples/CO2JS_FOOTER_DEMO.html) for a fully working,
+See [CO2JS\_FOOTER\_DEMO.html]({{ "/examples/CO2JS_FOOTER_DEMO.html" | relative_url }}) for a fully working,
 copy-paste example that also checks green-hosting status and formats transfer size — the same
 pattern used on the SUSTAINABILITY.md project site.
 
@@ -301,8 +301,8 @@ and full organizational reporting as your measurement practice matures.
 - [Ecograder](https://ecograder.com/)
 - [W3C Web Sustainability Guidelines — Business Strategy](https://www.w3.org/TR/web-sustainability-guidelines/#business-strategy-and-products)
 - [Green Web Foundation — hosting check](https://www.thegreenwebfoundation.org/)
-- [Measuring Web Energy Use](./measuring-energy/)
-- [GitHub Actions sustainability guide](./github-actions-sustainability/)
+- [Measuring Web Energy Use](./measuring-energy.md)
+- [GitHub Actions sustainability guide](./github-actions-sustainability.md)
 
 ---
 

@@ -2,9 +2,9 @@
 title: CI/CD Sustainability Best Practices
 ---
 
-# CI/CD Sustainability Best Practices
 
-Integrating sustainability into your CI/CD pipeline ensures that every byte transferred and every CPU cycle burned is intentional. This guide focuses on a **"Zero-Waste" strategy**: achieving **100/100 scores** on all pages and minimizing carbon intensity through local-first auditing and carbon-aware execution.
+Integrating sustainability into your CI/CD pipeline ensures that every byte transferred and every CPU cycle burned is intentional.
+This guide focuses on a **"Zero-Waste" strategy**: achieving **100/100 scores** on all pages and minimizing carbon intensity through local-first auditing and carbon-aware execution.
 
 -----
 
@@ -12,9 +12,10 @@ Integrating sustainability into your CI/CD pipeline ensures that every byte tran
 
 To be truly sustainable, we must avoid redundant compute.
 
-  * **The Shared Quality Gate:** Google Lighthouse audits both Accessibility and Performance in a single pass. We use this as a unified gate. A **100 score** in both categories is mandatory. This satisfies the requirements for both `ACCESSIBILITY.md` and `SUSTAINABILITY.md` without doubling the energy cost of the audit.
-  * **Local-First Default:** We run the bulk of testing on the developer’s machine to leverage local energy (often renewable in home/office settings) and reduce the "embodied carbon" of cloud-provider runners.
-  * **Carbon-Aware Execution:** The pipeline is configurable. If local energy consumption is higher (e.g., a gas-heavy local grid vs. a carbon-neutral data center), the audit can be offloaded to the server.
+* **The Shared Quality Gate:** Google Lighthouse audits both Accessibility and Performance in a single pass.
+  We use this as a unified gate. A **100 score** in both categories is mandatory. This satisfies the requirements for both `ACCESSIBILITY.md` and `SUSTAINABILITY.md` without doubling the energy cost of the audit.
+* **Local-First Default:** We run the bulk of testing on the developer’s machine to leverage local energy (often renewable in home/office settings) and reduce the "embodied carbon" of cloud-provider runners.
+* **Carbon-Aware Execution:** The pipeline is configurable. If local energy consumption is higher (e.g., a gas-heavy local grid vs. a carbon-neutral data center), the audit can be offloaded to the server.
 
 -----
 
@@ -172,21 +173,21 @@ We use **Eco-CI** to estimate the CO2 load of the pipeline itself. This helps id
 
 ## 6\. Governance & SLAs
 
-  * **The 100/100 Rule:** Any page with a Lighthouse Accessibility or Performance score under **100** blocks the merge.
-  * **Carbon Budget:** Any page exceeding **0.5g of CO2** (per CO2.js) triggers a manual "Weight Reduction" review.
-  * **Triage:** Failures from scheduled scans are converted into GitHub Issues. Monthly snapshots are archived to monitor the site's environmental impact over time.
-  * **External Audits:** Use [Open-Scans](https://github.com/mgifford/open-scans) for external, multi-engine validation of the live site.
+* **The 100/100 Rule:** Any page with a Lighthouse Accessibility or Performance score under **100** blocks the merge.
+* **Carbon Budget:** Any page exceeding **0.5g of CO2** (per CO2.js) triggers a manual "Weight Reduction" review.
+* **Triage:** Failures from scheduled scans are converted into GitHub Issues. Monthly snapshots are archived to monitor the site's environmental impact over time.
+* **External Audits:** Use [Open-Scans](https://github.com/mgifford/open-scans) for external, multi-engine validation of the live site.
 
 -----
 
 ## References
 
-  * [CO2.js Overview](https://developers.thegreenwebfoundation.org/co2js/overview/): The standard for calculating digital carbon footprints.
-  * [Eco-CI Action](https://www.google.com/search?q=https://github.com/green-coding-berlin/eco-ci-action): Measuring energy in GitHub Actions.
-  * [Open-Scans](https://github.com/mgifford/open-scans): External sustainability auditing.
-  * [Green DevOps (Medium)](https://medium.com/@pranabpiitk2024/green-devops-measuring-and-reducing-carbon-emissions-in-ci-cd-pipelines-d91ce54adbe0): Measuring and reducing carbon in pipelines.
-  * [Carbon-Aware CI/CD Strategies (BugFree.ai)](https://bugfree.ai/knowledge-hub/carbon-aware-ci-cd-deployment-strategies)
-  * [Carbon Conscious Pipelines (DiverseDaily)](https://diversedaily.com/carbon-conscious-ci-cd-pipelines-optimizing-development-and-testing-environments-for-energy-efficiency/)
-  * [Green DevOps (DZone)](https://dzone.com/articles/green-devops-sustainable-ci-cd-cloud)
-  * [Sustainable Software Engineering (ArXiv)](https://arxiv.org/pdf/2310.18718)
-  * [Sustainable CI/CD Practices (GraphApp)](https://www.graphapp.ai/blog/sustainable-ci-cd-practices-how-to-optimize-resource-usage-in-build-pipelines)
+* [CO2.js Overview](https://developers.thegreenwebfoundation.org/co2js/overview/): The standard for calculating digital carbon footprints.
+* [Eco-CI Action](https://github.com/green-coding-solutions/eco-ci-energy-estimation): Measuring energy in GitHub Actions.
+* [Open-Scans](https://github.com/mgifford/open-scans): External sustainability auditing.
+* [Green DevOps (Medium)](https://medium.com/@pranabpiitk2024/green-devops-measuring-and-reducing-carbon-emissions-in-ci-cd-pipelines-d91ce54adbe0): Measuring and reducing carbon in pipelines.
+* [Carbon-Aware CI/CD Strategies (BugFree.ai)](https://bugfree.ai/knowledge-hub/carbon-aware-ci-cd-deployment-strategies)
+* [Carbon Conscious Pipelines (DiverseDaily)](https://diversedaily.com/carbon-conscious-ci-cd-pipelines-optimizing-development-and-testing-environments-for-energy-efficiency/)
+* [Green DevOps (DZone)](https://dzone.com/articles/green-devops-sustainable-ci-cd-cloud)
+* [Sustainable Software Engineering (ArXiv)](https://arxiv.org/pdf/2310.18718)
+* [Sustainable CI/CD Practices (GraphApp)](https://www.graphapp.ai/blog/sustainable-ci-cd-practices-how-to-optimize-resource-usage-in-build-pipelines)
