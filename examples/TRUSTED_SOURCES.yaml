@@ -53,12 +53,12 @@ sources:
     status: active
 
   - id: w3c-wsg-guidelines-json
-    domain: WSG guidelines.json (editor draft)
+    domain: WSG guidelines.json
     url: w3c.github.io/sustainableweb-wsg/guidelines.json
     full_url: https://w3c.github.io/sustainableweb-wsg/guidelines.json
     best_for: machine-readable guidelines, automation, tooling
     description: >
-      Machine-readable JSON representation of the WSG editor draft, useful for
+      Machine-readable JSON representation of the WSG, useful for
       tooling, automation, and CI integrations.
     authority_level: authoritative
     topic_tags:
